@@ -1,0 +1,92 @@
+META_ARC: "siamsolt_googlenet"
+
+BACKBONE:
+    TYPE: "googlenet_ou"
+    PRETRAINED: 'pretrained_models/inception_v3.pth'
+    # 'Conv2d_1a_3x3', 'Conv2d_2a_3x3', 'Conv2d_2b_3x3', 'Conv2d_3b_1x1', 'Conv2d_4a_3x3',
+    TRAIN_LAYERS: ['Mixed_5b','Mixed_5c','Mixed_5d', 'Mixed_6a', 'Mixed_6b', 'Mixed_6c', 'Mixed_6d', 'Mixed_6e', 'channel_reduce']
+    #TRAIN_LAYERS: ['stem', 'Mixed_5b','Mixed_5c','Mixed_5d', 'Mixed_6a', 'Mixed_6c', 'Mixed_6d', 'Mixed_6e', 'channel_reduce']
+    CHANNEL_REDUCE_LAYERS: ['channel_reduce']
+    TRAIN_EPOCH: 5
+    #TRAIN_EPOCH: 5
+    CROP_PAD: 4
+    LAYERS_LR: 0.1
+
+TRACK:
+    TYPE: 'SiamGATTracker'
+    EXEMPLAR_SIZE: 127
+    INSTANCE_SIZE: 287
+    SCORE_SIZE: 25
+    CONTEXT_AMOUNT: 0.5
+    STRIDE: 8
+    OFFSET: 45
+
+TRAIN:
+    EPOCH: 40
+    START_EPOCH: 0
+    EXEMPLAR_SIZE: 127
+    INSTANCE_SIZE: 287
+    SEARCH_SIZE: 287
+    BATCH_SIZE: 12
+    GIOU_WEIGHT: 2.0
+    L1_WEIGHT: 0.05
+    IOU_WEIGHT: 2.0
+    CLS_WEIGHT: 8.0
+    LOC_WEIGHT: 1.0
+    CEN_WEIGHT: 4.0
+    RESUME: ''
+    PRETRAINED: ''
+    NUM_CLASSES: 2
+    NUM_CONVS: 4
+    PRIOR_PROB: 0.01
+    OUTPUT_SIZE: 25
+    ATTENTION: True
+    NUM_WORKERS: 4
+    WEIGHT_DECAY: 0.0005
+    BASE_LR: 0.0005
+    LR:
+      TYPE: 'log'
+      KWARGS:
+        start_lr: 0.05
+        end_lr: 0.0005
+    LR_WARMUP:
+        TYPE: 'step'
+        EPOCH: 5
+        KWARGS:
+            start_lr: 0.005
+            end_lr: 0.05
+            step: 1
+
+
+DATASET:
+    NAMES:
+        - 'VID'
+        - 'YOUTUBEBB'
+        - 'TrackingNet'
+        - 'GOT'
+        - 'LaSOT'
+        #- 'COCO'
+        - 'DET'
+        - 'WebUAV'
+
+    VIDEOS_PER_EPOCH: 15000000
+
+    TEMPLATE:
+        SHIFT: 4
+        SCALE: 0.05
+        #BLUR: 0.0
+        #FLIP: 0.0
+        BLUR: 0.1
+        FLIP: 0.1
+        COLOR: 1.0
+
+    SEARCH:
+        SHIFT: 64
+        SCALE: 0.18
+        BLUR: 0.2
+        #FLIP: 0.0
+        FLIP: 0.1
+        COLOR: 1.0
+    # NEG: 0.15
+    NEG: 0.00
+    GRAY: 0.05

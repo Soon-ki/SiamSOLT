@@ -1,4 +1,4 @@
-# SiamGAT
+# SiamSOLT
 
 ## 1. Environment setup
 This code has been tested on Ubuntu 18.04, Python 3.7, Pytorch 1.10.0, CUDA 11.3.
@@ -20,8 +20,8 @@ pip install -r requirements.txt
         <td>Success</td>
         <td>72.3</td>
         <td rowspan="2" align=center>
-			<a href="https://drive.google.com/file/d/1TXjqUeUhBw1HPanAlQr91HKFLix9bFLb/view?usp=drive_link">Google Driver</a>/<br>
-			<a href="https://drive.google.com/file/d/18cuQZj0hcrgHkd3g5iHNsiFZsvsH1bR2/view?usp=drive_link">Google Driver</a>
+			<a href="https://drive.google.com/file/d/1TXjqUeUhBw1HPanAlQr91HKFLix9bFLb/view?usp=drive_link_">Google Driver</a>/<br>
+			<a href="https://drive.google.com/file/d/18cuQZj0hcrgHkd3g5iHNsiFZsvsH1bR2/view?usp=drive_link_">Google Driver</a>
 		</td>
     </tr>
     <tr>
@@ -33,8 +33,8 @@ pip install -r requirements.txt
         <td>Success</td>
         <td>68.6</td>
         <td rowspan="2" align=center>
-			<a href="https://drive.google.com/file/d/1TXjqUeUhBw1HPanAlQr91HKFLix9bFLb/view?usp=drive_link">Google Driver</a>/<br>
-			<a href="https://drive.google.com/file/d/18cuQZj0hcrgHkd3g5iHNsiFZsvsH1bR2/view?usp=drive_link">Google Driver</a>
+			<a href="https://drive.google.com/file/d/1TXjqUeUhBw1HPanAlQr91HKFLix9bFLb/view?usp=drive_link_">Google Driver</a>/<br>
+			<a href="https://drive.google.com/file/d/18cuQZj0hcrgHkd3g5iHNsiFZsvsH1bR2/view?usp=drive_link_">Google Driver</a>
 		</td>
     </tr>
     <tr>
@@ -44,44 +44,44 @@ pip install -r requirements.txt
     <tr>
         <td rowspan="3" align=center>LaSOT</td>
         <td>Success</td>
-        <td>75.7</td>
+        <td>69.0</td>
         <td rowspan="3" align=center>
-			<a href="https://drive.google.com/file/d/1VYQqlg6iXJDDWnDTXNJxHBhSIdy1SQvD/view?usp=drive_link">Google Driver</a>/<br>
-			<a href="https://drive.google.com/file/d/1nJwSXbZ5lrx8Sc1DS9Jka-r69ajUE6ka/view?usp=drive_link">Google Driver</a>
+			<a href="https://drive.google.com/file/d/1VYQqlg6iXJDDWnDTXNJxHBhSIdy1SQvD/view?usp=drive_link_">Google Driver</a>/<br>
+			<a href="https://drive.google.com/file/d/1nJwSXbZ5lrx8Sc1DS9Jka-r69ajUE6ka/view?usp=drive_link_">Google Driver</a>
 		</td>
     </tr>
     <tr>
         <td>Norm precision</td>
-        <td>59.9</td>
+        <td>85.5</td>
     </tr>
     <tr>
         <td>Precision</td>
-        <td>46.7.0</td>
+        <td>82.5</td>
     </tr>
     <tr>
         <td rowspan="3" align=center>LaSOT_ext</td>
         <td>Success</td>
-        <td>61.1</td>
+        <td>49.7</td>
         <td rowspan="3" align=center>
-			<a href="https://drive.google.com/file/d/1tLVz-axrwON9umj_2hzJCSvv29OP3Jxn/view?usp=drive_link">Google Driver</a>/<br>
-			<a href="https://drive.google.com/file/d/1NyB4OGQOdWCYS8QiZN8EZ4kNkG7CQ6pB/view?usp=drive_link">Google Driver</a>
+			<a href="https://drive.google.com/file/d/1tLVz-axrwON9umj_2hzJCSvv29OP3Jxn/view?usp=drive_link_">Google Driver</a>/<br>
+			<a href="https://drive.google.com/file/d/1NyB4OGQOdWCYS8QiZN8EZ4kNkG7CQ6pB/view?usp=drive_link_">Google Driver</a>
 		</td>
     </tr>
     <tr>
         <td>Norm precision</td>
-        <td>78.5</td>
+        <td>62.0</td>
     </tr>
     <tr>
         <td>Precision</td>
-        <td>64.0</td>
+        <td>64.1</td>
     </tr>
     <tr>
         <td rowspan="3" align=center>GOT10k</td>
         <td>AO</td>
-        <td>71.8</td>
+        <td>75.0</td>
         <td rowspan="3" align=center>
-			<a href="https://drive.google.com/file/d/1nf_4iC2Z9ho4Nl3c1WHdda6dJPCVsknm/view?usp=drive_link">Google Driver</a>/<br>
-			<a href="https://drive.google.com/file/d/1aj0PprJcpSlZzhO0NbNtNZYbaYhLQt8F/view?usp=drive_link">Google Driver</a>
+			<a href="https://drive.google.com/file/d/1nf_4iC2Z9ho4Nl3c1WHdda6dJPCVsknm/view?usp=drive_link_">Google Driver</a>/<br>
+			<a href="https://drive.google.com/file/d/1aj0PprJcpSlZzhO0NbNtNZYbaYhLQt8F/view?usp=drive_link_">Google Driver</a>
 		</td>
     </tr>
     <tr>
@@ -97,8 +97,8 @@ pip install -r requirements.txt
         <td>Success</td>
         <td>68.7</td>
         <td rowspan="3" align=center>
-			<a href="https://drive.google.com/file/d/1k42acqvHyWcFTk3XKOTHLco1_YIkTOre/view?usp=drive_link">Google Driver</a>/<br>
-			<a href="https://drive.google.com/file/d/1E8GhnCM667ajv4WUh8VBONtkzsgKLkrb/view?usp=drive_link">Google Driver</a>
+			<a href="https://drive.google.com/file/d/1k42acqvHyWcFTk3XKOTHLco1_YIkTOre/view?usp=drive_link_">Google Driver</a>/<br>
+			<a href="https://drive.google.com/file/d/1E8GhnCM667ajv4WUh8VBONtkzsgKLkrb/view?usp=drive_link_">Google Driver</a>
 		</td>
     </tr>
     <tr>
